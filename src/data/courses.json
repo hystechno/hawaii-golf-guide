@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-10-06",
+    "last_updated": "2026-11-03",
     "source": "Hawaii State Golf Association + Manual Research",
     "total_courses": 85,
     "total_courses_by_island": {
@@ -532,11 +532,11 @@
         "championship_9_hole_weekend": "$40",
         "executive_visitor_riding": "$65",
         "executive_visitor_walking": "$50",
-        "executive_resident_riding_weekday": "$37",
+        "executive_resident_riding_weekday": "$38",
         "executive_resident_walking_weekday": "$23",
-        "executive_resident_riding_weekend": "$42",
+        "executive_resident_riding_weekend": "$43",
         "executive_resident_walking_weekend": "$28",
-        "club_rental_championship": "$75",
+        "club_rental_championship": "$80 (Callaway Paradym/Rogue ST, includes sleeve of balls and tees)",
         "club_rental_executive": "$40",
         "cart_fee": "$15",
         "senior_rate": "$53 (60+ Kama'aina, Weekday)",
@@ -2292,8 +2292,6 @@
         "non_resident_morning": "$180",
         "non_resident_afternoon": "$120",
         "non_resident_twilight": "$96",
-        "kamaaina_weekday": "$60",
-        "kamaaina_senior_60_weekday_am": "$53",
         "kamaaina_afternoon_weekday": "$50",
         "kamaaina_twilight": "$40",
         "kamaaina_9_hole": "$35",
@@ -2301,7 +2299,8 @@
         "kamaaina_weekend_pm": "$55",
         "walking_all_4pm": "$20 (Kama'aina, Junior, Non-Resident)",
         "2_some_exclusive_local": "$20",
-        "2_some_exclusive_non_resident": "$30"
+        "2_some_exclusive_non_resident": "$30",
+        "note": "As of 2026-11-03 the official rate card (royalkuniacc.com/course-rates) no longer publishes a weekday-morning Kama'aina rate (previously $60) or Senior 60+ weekday-am rate (previously $53); published Kama'aina card now lists afternoon $50 (Mon-Fri), twilight $40, 9-hole $35, weekend $70 am / $55 pm. Morning Kama'aina pricing may still be available via the online tee-time booking page."
       },
       "amenities": [
         "Target Style",
@@ -4564,10 +4563,10 @@
       "style": "Upcountry course with mountain views",
       "description": "Perched on the slopes of Hualalai with cooler climate and panoramic views",
       "rates": {
-        "visitor_morning_fri_sun": "$153",
-        "visitor_morning_mon_thu": "$137",
-        "visitor_afternoon_fri_sun": "$135",
-        "visitor_afternoon_mon_thu": "$115",
+        "visitor_morning_fri_sun": "$159",
+        "visitor_morning_mon_thu": "$139",
+        "visitor_afternoon_fri_sun": "$139",
+        "visitor_afternoon_mon_thu": "$119",
         "visitor_twilight_2pm": "$70",
         "rider_fee": "$45",
         "junior_rider": "$35",
